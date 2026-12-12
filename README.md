@@ -1,6 +1,8 @@
-# pA1N K1ll3r (ASI Malware Analysis)
+# pA1N K1ll3r (ASI Malware Analysis) — release 0000: MEMZ
 
-Rescue tool for a Windows PC on which the MEMZ trojan has **just been started and not yet restarted**.
+One rescue tool per malware family, from Artfical Security Intelligence (ASI). This first release, **0000**, targets MEMZ: a Windows PC on which the trojan has **just been started and not yet restarted**.
+
+Download the latest build from [db.artfical.com/painkiller](https://db.artfical.com/painkiller) or this repo's [Releases](https://github.com/Artfical/pA1N-K1ll3r/releases).
 
 ## What MEMZ does (from its published source)
 - Starts five `/watchdog` copies and one `/main` copy; when a copy disappears the others force a blue screen.

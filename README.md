@@ -4,6 +4,9 @@ One rescue tool per malware family, from Artfical Security Intelligence (ASI). T
 
 Download the latest build from [db.artfical.com/painkiller](https://db.artfical.com/painkiller) or this repo's [Releases](https://github.com/Artfical/pA1N-K1ll3r/releases).
 
+[![Sponsored by Yiğit Hosting](assets/yigit-hosting.png)](https://yigithosting.com)
+Sponsored by [Yiğit Hosting](https://yigithosting.com), which hosts ASI's db.artfical.com and submit.artfical.com.
+
 ## What MEMZ does (from its published source)
 - Starts five `/watchdog` copies and one `/main` copy; when a copy disappears the others force a blue screen.
 - `/main` writes 64 KB over the start of the first disk, wiping the partition table.
